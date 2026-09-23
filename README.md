@@ -1,4 +1,4 @@
-Hey there! 🌟 My name is Vivek Jude Manoj, and I am an aspiring Software and Machine Learning Engineer, currently pursuing my bachelor's degree in Computer Science at the University of Waterloo. 🎓
+Hey there! 🌟 My name is Vivek Jude Manoj, and I am an aspiring Software Engineer, currently pursuing my bachelor's degree in Computer Science and AI at the University of Waterloo. 🎓
 
 📫 Get in Touch!
 Email: vjmanoj@uwaterloo.ca
